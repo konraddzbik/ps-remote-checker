@@ -1,5 +1,5 @@
 # Official multi-arch image (amd64 / arm64 / arm/v7); Supervisor picks the platform via --platform.
-FROM python:3.12-alpine3.20
+FROM python:3.12-alpine3.25
 
 RUN adduser -D -H -s /sbin/nologin psrc
 
